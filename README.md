@@ -1,5 +1,12 @@
 # Entropy32
 
+> **This repository is archived.** Entropy32 (the DIP, hand-solderable
+> board) now lives in the combined Entropy32 repository, under
+> [`entropy32/`](https://github.com/captainchapster/Entropy32/tree/main/entropy32),
+> next to Entropy32 Plus and the Recorder. Please open issues and pull
+> requests there. This copy is kept read-only so old links and clones keep
+> working. Its full history is preserved in the new repository.
+
 ![Assembled PCB](images/entropy32.png)
 
 **Entropy32** (aka *The Universe Bifurcator*) is a dedicated Bitcoin seed phrase generator that uses radioactive decay as its entropy source. It's completely open source and designed to be simple, auditable, and buildable by anyone with readily available components.
